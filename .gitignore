@@ -1,5 +1,16 @@
 __pycache__/
 *.py[cod]
 *$py.class
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.bak
+*.tmp
+CyberSentinal_Log_*.csv
+CyberSentinal_Log_*.json
 .vscode/
 .idea/
+
